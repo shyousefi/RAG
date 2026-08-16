@@ -5,3 +5,4 @@ langchain-chroma==0.1.*
 pypdf
 streamlit
 python-dotenv
+flashrank
